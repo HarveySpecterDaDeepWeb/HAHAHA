@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ConcursosPlay</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#141414;
+    color:white;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    background:linear-gradient(to bottom, rgba(0,0,0,0.9), transparent);
+    padding:20px;
+    display:flex;
+    align-items:center;
+    z-index:100;
+}
+
+.logo{
+    color:#e50914;
+    font-size:28px;
+    font-weight:bold;
+    margin-right:40px;
+}
+
+nav a{
+    color:white;
+    margin-right:20px;
+    text-decoration:none;
+    font-size:14px;
+}
+
+.banner{
+    background:url("https://images.unsplash.com/photo-1434030216411-0b793f4b4173") center/cover no-repeat;
+    height:70vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding-left:60px;
+}
+
+.banner h1{
+    font-size:50px;
+}
+
+.banner p{
+    max-width:500px;
+}
+
+.btn{
+    margin-top:20px;
+}
+
+.btn button{
+    padding:10px 20px;
+    margin-right:10px;
+    border:none;
+    font-size:16px;
+    cursor:pointer;
+}
+
+.play{
+    background:white;
+}
+
+.info{
+    background:rgba(109,109,110,0.7);
+    color:white;
+}
+
+.row{
+    margin-top:30px;
+    padding-left:20px;
+}
+
+.row h2{
+    margin-left:20px;
+}
+
+.row-videos{
+    display:flex;
+    overflow-x:auto;
+    padding:20px;
+}
+
+.row-videos::-webkit-scrollbar{
+    display:none;
+}
+
+.card{
+    min-width:250px;
+    margin-right:10px;
+    transition:transform 0.3s;
+}
+
+.card img{
+    width:100%;
+    border-radius:4px;
+}
+
+.card:hover{
+    transform:scale(1.08);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#777;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">ConcursosPlay</div>
+<nav>
+<a href="#">Início</a>
+<a href="#">Matérias</a>
+<a href="#">Simulados</a>
+<a href="#">Minha Lista</a>
+</nav>
+</header>
+
+<section class="banner">
+<h1>Estude para Concursos</h1>
+<p>Aulas completas para concursos públicos: Direito, Português, Matemática e muito mais.</p>
+
+<div class="btn">
+<button class="play">▶ Assistir</button>
+<button class="info">Mais Informações</button>
+</div>
+</section>
+
+<section class="row">
+<h2>Direito Constitucional</h2>
+
+<div class="row-videos">
+
+<div class="card">
+<img src="https://img.youtube.com/vi/9v8zG3E1W1U/maxresdefault.jpg">
+<p>Aula 1 - Princípios Fundamentais</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/1x8HkG9Kq1Q/maxresdefault.jpg">
+<p>Aula 2 - Direitos Fundamentais</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/z0G2d9pK9Zc/maxresdefault.jpg">
+<p>Aula 3 - Organização do Estado</p>
+</div>
+
+</div>
+</section>
+
+<section class="row">
+<h2>Português</h2>
+
+<div class="row-videos">
+
+<div class="card">
+<img src="https://img.youtube.com/vi/fH2H0g4FZqE/maxresdefault.jpg">
+<p>Interpretação de Texto</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/vsM0p6H5c0I/maxresdefault.jpg">
+<p>Crase</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/EGs2F7E6z3g/maxresdefault.jpg">
+<p>Concordância Verbal</p>
+</div>
+
+</div>
+</section>
+
+<section class="row">
+<h2>Matemática</h2>
+
+<div class="row-videos">
+
+<div class="card">
+<img src="https://img.youtube.com/vi/6Cz3sYf3c1E/maxresdefault.jpg">
+<p>Regra de Três</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/2K1Z3m3hY2k/maxresdefault.jpg">
+<p>Porcentagem</p>
+</div>
+
+<div class="card">
+<img src="https://img.youtube.com/vi/3P9F5Y6J2Qk/maxresdefault.jpg">
+<p>Probabilidade</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>© 2026 ConcursosPlay</p>
+</footer>
+
+</body>
+</html>
